@@ -1,0 +1,100 @@
+//==============================countDigit======================================
+
+// function countDigit(n){
+//   if(n.length==0){
+//     return 1
+//   }
+//   let count=0;
+//   while(n>0){
+//   n= Math.floor(n / 10);
+//   count++;
+//   }
+//   return count 
+// }
+
+// console.log(countDigit(n))
+
+//===============================pelindrome program======================================
+//pelindrome program
+// let n=1212;
+// function isPelindrome(n){
+//   if(n.length==0){
+//     console.log("not a pelindrome")
+//   }
+//   let rev=0;
+//   let xCopy =n;
+//   while(n>0){
+//   let rem = n%10;
+//   rev =  (rev*10) + rem;
+//   n=Math.floor(n / 10);
+//   }
+ 
+//   return (xCopy ==rev) ? "Pelindrome" :"Not Pelindrome";
+// }
+
+// console.log(isPelindrome(n))
+
+
+
+//===============================Licence Key Formatting======================================
+// let key="5F3Z-2e-g-W";
+// let k=2;
+// function keyFormatting(key,k){
+
+
+// const cleaner = key.replace(/-/g,"").toUpperCase()
+// console.log(cleaner)
+
+// let results=[];
+// let count=0;
+// for(let i=cleaner.length-1;i>=0;i--){
+//   results.push(cleaner[i])
+//   count++;
+  
+//   if(count==k && i!=0){
+//     results.push("-");
+//     count=0;
+//   }
+// }
+//   return results.reverse().join('')
+// }
+
+// console.log(keyFormatting(key,k))
+
+//==================================Remove Element from array======================
+// let arr=[2,1,2,3,4,4,5]
+
+// function removeElement(arr,val){
+//   let x=0;
+//   for(let i=0;i<arr.length;i++){
+//     if(arr[i] !==val){
+//       arr[x] = arr[i]
+//       x= x+1;
+//     }
+//   }
+//   arr.length=x;
+//   return arr;
+// }
+
+// console.log(removeElement(arr,2))
+
+
+//==================================Remove Dublicate Element from array======================
+
+// var removeDuplicates = function(nums) {
+//       let x = 0;
+//       for (let i = 1; i < nums.length; i++) {
+//           if (nums[i] > nums[x]) {
+//               x++;
+//               nums[x] = nums[i];
+//           }
+//       }
+//       return x + 1;
+//   }; 
+
+// let nums = [0,0,1,1,1,2,2,3,3,4];
+// let k = removeDuplicates(nums);
+
+// console.log(k);        // 2
+// console.log(nums); 
+
